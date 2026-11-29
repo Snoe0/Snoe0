@@ -6,7 +6,7 @@
 
 I'm a full-stack developer in New York and a 2026 grad of RIT's New Media Interactive Development program. Right now I'm working freelance running [Muntin Studio](https://muntin.studio), a tech partner for architecture firms. 
 
-Most of what I build is private. Client projects, business projects, and my trading tools all live in private repos, and on my own projects I rarely use PRs, so the repo list and contribution graph here only show part of it.
+Most of what I build is private. Client projects, business projects, and my trading tools all live in private repos.
 
 ## Projects
 
