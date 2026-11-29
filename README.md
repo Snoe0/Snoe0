@@ -1,6 +1,6 @@
-<img src="header.jpg" alt="Hi, I'm Yuri. Full-stack developer in New York." width="100%">
+<img src="header.jpg" alt="Hi, I'm Yuri. Interactive Developer + Automation Engineer @ Muntin Studio." width="100%">
 
-I'm a full-stack developer and 2026 grad of RIT's New Media Interactive Development program, running [Muntin Studio](https://muntin.studio), a tech partner for architecture firms.
+I'm a full-stack developer in New York and 2026 grad of RIT's New Media Interactive Development program, running [Muntin Studio](https://muntin.studio), a tech partner for architecture firms.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yurikorolev.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yuriikorolev)
