@@ -6,6 +6,10 @@ I'm a full-stack developer and 2026 grad of RIT's New Media Interactive Developm
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yuriikorolev)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuri@yurikorolev.com)
 
+## Muntin Studio
+
+<a href="https://muntin.studio"><img src="muntin.jpg" alt="Muntin: Less admin. More architecture." width="100%"></a>
+
 ## Korrit
 
 <a href="https://korrit.app"><img src="korrit.png" alt="Korrit: projects, time, clients and finance for architecture firms" width="100%"></a>
