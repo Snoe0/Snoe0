@@ -1,4 +1,4 @@
-<img src="header.jpg" alt="Hi, I'm Yuri. Interactive Developer + Automation Engineer." width="100%">
+<img src="header.jpg" alt="Hi, I'm Yuri. Interactive Developer + Automation Engineer @ Muntin Studio." width="100%">
 
 I'm a full-stack developer in New York and 2026 grad of RIT's New Media Interactive Development program, running [Muntin Studio](https://muntin.studio), a tech partner for architecture firms.
 
